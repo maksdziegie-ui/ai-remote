@@ -2,12 +2,18 @@
 
 > **English version:** [ai-remote-english](https://github.com)
 
-jak go tystatować
-'''bash
-chmod 777 start.sh
-./start.sh
-'''
 Lokalny agent sterujący pulpitem dla systemu Raspberry Pi OS (Debian z Waylandem). Program wykonuje zrzut ekranu, przekazuje go do lokalnego modelu językowego w celu ułożenia krótkiego planu działań, a następnie czeka na ręczne potwierdzenie użytkownika przed wykonaniem kliknięć czy wpisaniem tekstu.
+
+---
+
+## Szybki start (automatyczny)
+
+Aby nadać uprawnienia i uruchomić skrypt startowy:
+
+```bash
+chmod +x start.sh
+./start.sh
+```
 
 ---
 
@@ -57,7 +63,7 @@ ollama pull qwen2.5vl:3b
 
 ---
 
-## Uruchamianie
+## Uruchamianie ręczne
 
 1. W katalogu `ai-remote` uruchom aplikację:
    ```bash
@@ -75,4 +81,3 @@ ollama pull qwen2.5vl:3b
 * **Wersja początkowa:** Aplikacja obsługuje podstawowe kliknięcia, wpisywanie tekstu i wybrane klawisze.
 * **Zatwierdzanie kroków:** Przed każdym zestawem wymagane jest potwierdzenie – zawsze sprawdzaj plan i efekt na ekranie.
 * **Prywatność:** Nie wpisuj haseł ani danych poufnych. Zrzuty ekranu trafiają do lokalnego serwera Ollama.
-
