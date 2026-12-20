@@ -2,6 +2,11 @@
 
 > **English version:** [ai-remote-english](https://github.com)
 
+jak go tystatować
+'''bash
+chmod 777 start.sh
+./start.sh
+'''
 Lokalny agent sterujący pulpitem dla systemu Raspberry Pi OS (Debian z Waylandem). Program wykonuje zrzut ekranu, przekazuje go do lokalnego modelu językowego w celu ułożenia krótkiego planu działań, a następnie czeka na ręczne potwierdzenie użytkownika przed wykonaniem kliknięć czy wpisaniem tekstu.
 
 ---
