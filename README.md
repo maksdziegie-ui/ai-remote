@@ -20,6 +20,7 @@ Zainstaluj dostępny pakiet systemowy:
 ```bash
 sudo apt update
 sudo apt install python3-tk grim
+curl -fsSL https://ollama.com/install.sh | sh
 ```
 
 Na tym Raspberry Pi pakietu `ydotool` nie ma w repozytoriach Debiana, więc skompilowałem oficjalną wersję 1.0.4 i zainstalowałem ją w `/usr/local/bin`. Żeby uruchomić sterowanie po restarcie, załaduj moduł `uinput` i włącz usługę użytkownika:
