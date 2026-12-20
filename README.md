@@ -1,3 +1,4 @@
+# Polish
 # AI Remote
 
 Lokalny asystent dla Raspberry Pi OS / Debiana z Waylandem. Model ogląda zrzut ekranu, układa krótki plan i czeka na zatwierdzenie przed klikaniem lub pisaniem. Obraz i polecenia są wysyłane do lokalnej usługi Ollama.
