@@ -1,5 +1,6 @@
 # Polish
 # AN english in 
+https://github.com/maksdziegie-ui/ai-remote-english
 # AI Remote                                                                                                                                                                                                                                                 
 
  
